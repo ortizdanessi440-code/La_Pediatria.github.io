@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PediaCare — Enfermedades</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-logo">Pedia<span>tria</span></div>
+    
+    </nav>
+
+    <div class="hero-menu-container">
+        <div class="hero-menu-grid">
+            <a href="PEDIATRIA1.html" class="btn-menu">Inicio</a>
+            <a href="Que es.html" class="btn-menu">¿Qué es?</a>
+            <a href="vacunas.html" class="btn-menu">Vacunación</a>
+            <a href="desarrollo.html" class="btn-menu">Desarrollo</a>
+            <a href="nutricion.html" class="btn-menu">Nutrición</a>
+            <a href="enfermedades.html" class="btn-menu">Enfermedades</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <span class="section-tag">Salud Infantil</span>
+        <h2 class="section-title">Enfermedades Comunes en Niños</h2>
+        <div class="divider"></div>
+        <p>Es completamente normal que los niños experimenten varios episodios infecciosos al año mientras su sistema inmune se entrena. Aquí detallamos los síntomas y pautas para las patologías más usuales:</p>
+        
+        <br>
+        <div class="accordion">
+            <div class="acc-item">
+                <div class="acc-header" onclick="toggleAcc(this)">Resfriado Común e Influenza <span>+</span></div>
+                <div class="acc-body">
+                    <p>Son infecciones de origen predominantemente viral. Provocan congestión, estornudos, mucosidad transitoria y fiebre leve.</p>
+                    <br>
+                    <p><strong>Tratamiento general:</strong> Reposo prolongado, lavados nasales frecuentes con suero fisiológico para facilitar la respiración e hidratación constante con agua o leche.</p>
+                </div>
+            </div>
+            
+            <div class="acc-item">
+                <div class="acc-header" onclick="toggleAcc(this)">Otitis Media Aguda <span>+</span></div>
+                <div class="acc-body">
+                    <p>Es una inflamación o acumulación de líquido en el espacio detrás del tímpano, sumamente dolorosa y común tras un resfriado mal drenado.</p>
+                    <br>
+                    <p><strong>Tratamiento general:</strong> Requiere una otoscopia hecha por un médico para determinar si la infección es bacteriana (lo que exigiría antibiótico) o viral.</p>
+                </div>
+            </div>
+            
+            <div class="acc-item">
+                <div class="acc-header" onclick="toggleAcc(this)">Gastroenteritis Aguda <span>+</span></div>
+                <div class="acc-body">
+                    <p>Infección estomacal que desencadena vómitos repetitivos, cólicos estomacales y evacuaciones líquidas frecuentes.</p>
+                    <br>
+                    <p><strong>Tratamiento general:</strong> La prioridad absoluta es prevenir la deshidratación. Se debe suministrar suero de rehidratación oral en pequeñas cucharadas constantes, evitando jugos azucarados o bebidas deportivas ordinarias.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p><strong>PediaCare</strong> — Clínica de Pediatría Integral | © 2026 Todos los derechos reservados</p>
+    </footer>
+
+    <script>
+        function toggleAcc(header) {
+            const item = header.parentElement;
+            item.classList.toggle('open');
+        }
+    </script>
+</body>
+</html>
